@@ -258,8 +258,8 @@ jobs:
 
       - name: install missing libtiff5
         run: |
-          wget https://archive.ubuntu.com/ubuntu/pool/main/t/tiff/libtiff5_4.3.0-6ubuntu0.12_amd64.deb
-          sudo apt install ./libtiff5_4.3.0-6ubuntu0.12_amd64.deb
+          wget https://archive.ubuntu.com/ubuntu/pool/main/t/tiff/libtiff5_4.3.0-6ubuntu0.13_amd64.deb
+          sudo apt install ./libtiff5_4.3.0-6ubuntu0.13_amd64.deb
 
       - name: download linuxdeploy and plugins
         run: |
